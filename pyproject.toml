@@ -1,0 +1,23 @@
+[project]
+name = "bgremover"
+version = "0.1.0"
+description = "Remove image backgrounds from JPG, JPEG, or PNG inputs and save transparent PNG outputs."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "onnxruntime>=1.23.0",
+    "pillow>=11.2.1",
+    "pyside6>=6.9.0",
+    "rembg>=2.0.67",
+]
+
+[project.scripts]
+bgremover = "bgremover.cli:main"
+bgremover-gui = "bgremover.gui:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.uv]
+package = true
